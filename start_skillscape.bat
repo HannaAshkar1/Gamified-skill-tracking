@@ -1,4 +1,5 @@
 @echo off
-cd /d "C:\Users\hanna ashkar\OneDrive - Technion\Attachments\Desktop\runescapeSkills"
+cd /d ""
 python app.py
+
 pause 
